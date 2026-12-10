@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build output (also keeps Tailwind v4 content detection from scanning it)
+dist
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
