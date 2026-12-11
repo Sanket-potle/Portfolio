@@ -1,13 +1,12 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Services from './components/Services'
-import Projects from './components/Projects'
-import Skills from './components/Skills'
-import Process from './components/Process'
-import Testimonials from './components/Testimonials'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Services from "./components/Services";
+import Projects from "./components/Projects";
+import Skills from "./components/Skills";
+import Process from "./components/Process";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 /**
  * Single-page portfolio. All content lives in src/data/site.js.
@@ -16,7 +15,10 @@ export default function App() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-ink-950">
       {/* Page-wide ambient background */}
-      <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 -z-10"
+      >
         <div className="absolute inset-0 bg-ink-950" />
         <div className="absolute inset-0 bg-grid opacity-40 [mask-image:radial-gradient(ellipse_at_top,rgba(0,0,0,0.7),transparent_60%)]" />
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-sky-500/40 to-transparent" />
@@ -38,11 +40,10 @@ export default function App() {
         <Projects />
         <Skills />
         <Process />
-        <Testimonials />
         <Contact />
       </main>
 
       <Footer />
     </div>
-  )
+  );
 }

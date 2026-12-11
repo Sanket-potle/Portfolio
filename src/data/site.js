@@ -121,59 +121,7 @@ export const projects = [
     image: '/projects/kidba.jpg',
     repoUrl: '',
     featured: true,
-  },
-  {
-    id: 'travel-website',
-    title: 'Travel Website',
-    category: 'Website Development',
-    description:
-      'A destination discovery site with curated trip cards, filterable packages and an enquiry flow — built as a fully responsive marketing experience.',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Bootstrap'],
-    gradient: 'from-sky-500/80 via-cyan-400/60 to-indigo-500/80',
-    accent: '#38bdf8',
-    liveUrl: '', // EDIT: 'https://your-live-demo-url'
-    repoUrl: '', // EDIT: 'https://github.com/your-username/repo'
-    featured: true,
-  },
-  {
-    id: 'ecommerce-products',
-    title: 'E-commerce Product Website',
-    category: 'Responsive Web Design',
-    description:
-      'Product catalogue with category filtering, image galleries and a cart-ready layout, designed to stay crisp on every screen size.',
-    tech: ['React.js', 'Tailwind CSS', 'REST API'],
-    gradient: 'from-violet-500/80 via-fuchsia-400/60 to-purple-600/80',
-    accent: '#a78bfa',
-    liveUrl: '',
-    repoUrl: '',
-    featured: true,
-  },
-  {
-    id: 'business-landing',
-    title: 'Business Landing Page',
-    category: 'Landing Page',
-    description:
-      'A single-page landing experience for a service business: clear value proposition, benefit sections, FAQ and a focused call-to-action.',
-    tech: ['HTML5', 'Tailwind CSS', 'JavaScript'],
-    gradient: 'from-emerald-400/70 via-teal-400/60 to-cyan-500/80',
-    accent: '#34d399',
-    liveUrl: '',
-    repoUrl: '',
-    featured: false,
-  },
-  {
-    id: 'react-dashboard',
-    title: 'React Product Dashboard',
-    category: 'React Web Application',
-    description:
-      'An analytics-style dashboard with charts, sortable tables, dark UI and shared state handled by Redux Toolkit.',
-    tech: ['React.js', 'Redux Toolkit', 'Chart UI'],
-    gradient: 'from-amber-400/70 via-orange-400/60 to-rose-500/80',
-    accent: '#fb923c',
-    liveUrl: '',
-    repoUrl: '',
-    featured: false,
-  },
+  }
 ]
 
 export const skillGroups = [
