@@ -15,12 +15,6 @@ export default function Process() {
 
         {/* Steps */}
         <ol className="relative mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {/* connector line (desktop only) */}
-          <span
-            aria-hidden="true"
-            className="absolute left-0 right-0 top-8 hidden h-px bg-gradient-to-r from-transparent via-white/15 to-transparent lg:block"
-          />
-
           {processSteps.map((item, i) => (
             <Reveal key={item.step} delay={i * 110} className="h-full">
               <li className="group relative flex h-full flex-col rounded-3xl glass p-6 transition-all duration-500 hover:-translate-y-1.5 hover:border-white/20">

@@ -13,7 +13,7 @@ export const profile = {
   tagline:
     'I build fast, responsive and user-friendly websites for startups, small businesses, agencies and individual clients.',
   // EDIT: contact placeholders — swap for your real address / username
-  email: 'hello@sanketpotle.dev',
+  email: 'sanketpotle1129@gmail.com',
   socials: [
     { label: 'GitHub', href: 'https://github.com/your-username', username: '@your-username' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/your-username', username: 'in/your-username' },
